@@ -47,6 +47,15 @@ pip install -r requirements.txt
 ```bash
 python main.py
 ```
+## Future Enhancements
+
+* Integrate a database such as MySQL or SQLite for attendance storage.
+* Develop a web-based interface using Flask or Django.
+* Replace LBPH with deep learning-based face recognition models for higher accuracy.
+* Add real-time attendance reports and analytics.
+* Implement email notifications for attendance records.
+* Support multiple classrooms and subjects.
+* Add user authentication for administrators.
 
 ## Author
 
